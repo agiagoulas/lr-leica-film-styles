@@ -29,7 +29,7 @@ return {
   LrMetadataProvider = "MetadataDefinition.lua",
 
   -- Shown in File > Plug-in Manager
-  LrPluginInfoUrl = "https://www.giagoulas.com",
+  LrPluginInfoUrl = "https://github.com/agiagoulas/lr-leica-film-styles",
   LrPluginInfoProvider = "PluginInfoProvider.lua",
 
   VERSION = { major = 0, minor = 1, revision = 0 },
