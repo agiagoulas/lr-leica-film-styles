@@ -1,0 +1,14 @@
+# Sample raw files for local testing (large, personal) — never commit
+samples/
+*.DNG
+*.dng
+
+# Release build output
+dist/
+*.zip
+
+# exiftool backups
+*_original
+
+# macOS
+.DS_Store
