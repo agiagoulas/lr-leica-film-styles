@@ -1,3 +1,6 @@
+-- Copyright (C) 2026 Alexander Giagoulas
+-- SPDX-License-Identifier: GPL-3.0-or-later
+
 --[[
   Edit this file to change which profile each Leica film style gets.
   Reload the plug-in afterwards (File > Plug-in Manager > Reload Plug-in).

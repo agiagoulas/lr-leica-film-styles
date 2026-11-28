@@ -1,3 +1,6 @@
+-- Copyright (C) 2026 Alexander Giagoulas
+-- SPDX-License-Identifier: GPL-3.0-or-later
+
 --[[
   Lightroom-side logic: find exiftool, read the style tag for the selected
   photos, resolve the profiles and apply them.

@@ -1,3 +1,6 @@
+-- Copyright (C) 2026 Alexander Giagoulas
+-- SPDX-License-Identifier: GPL-3.0-or-later
+
 --[[
   Leica Film Styles — Lightroom Classic plug-in.
 
@@ -24,6 +27,10 @@ return {
   LrExportMenuItems = menuItems,
 
   LrMetadataProvider = "MetadataDefinition.lua",
+
+  -- Shown in File > Plug-in Manager
+  LrPluginInfoUrl = "https://www.giagoulas.com",
+  LrPluginInfoProvider = "PluginInfoProvider.lua",
 
   VERSION = { major = 0, minor = 1, revision = 0 },
 }

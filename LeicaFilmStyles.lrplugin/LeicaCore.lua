@@ -1,3 +1,6 @@
+-- Copyright (C) 2026 Alexander Giagoulas
+-- SPDX-License-Identifier: GPL-3.0-or-later
+
 --[[
   Pure-Lua helpers (no Lightroom imports) so they can be tested outside
   Lightroom with any Lua 5.1 interpreter.

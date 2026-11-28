@@ -3,6 +3,8 @@
 Lightroom Classic plugin that reads the film style from Leica M11 DNGs and
 applies the matching Adobe profile automatically.
 
+By Alexander Giagoulas · [giagoulas.com](https://www.giagoulas.com)
+
 | Camera film style | Profile applied |
 |---|---|
 | Standard | Adobe Color |
@@ -81,4 +83,6 @@ plugin and publishes a GitHub release with the changelog section as notes.
 
 ## License
 
-GPL-3.0. See [LICENSE](LICENSE).
+Copyright (C) 2026 Alexander Giagoulas.
+
+Licensed under the GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
