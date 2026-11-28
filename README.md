@@ -36,6 +36,7 @@ Select photos, then **Library → Plug-in Extras** (or **File → Plug-in Extras
   "Leica Film Style: <style>".
 - **Tag Leica Film Style Only:** fills the **Leica Film Style** field without
   changing develop settings.
+- **Set Up Keyboard Shortcut…:** see below (macOS).
 - **Write Debug Report for Selected Photo:** writes
   `~/Documents/LeicaFilmStyles-debug.txt`.
 
@@ -44,6 +45,20 @@ After importing, click **Previous Import** in the Catalog panel, select all, and
 
 **Leica Film Style** is searchable: use it in the Library Filter (Metadata) or as a
 Smart Collection rule (Other Metadata → Leica Film Style).
+
+## Keyboard shortcut (macOS)
+
+Lightroom plugins can't define shortcuts, but macOS can. Either:
+
+- In Lightroom, choose **Plug-in Extras → Set Up Keyboard Shortcut…**, pick the
+  keys (default ⌃L) and click **Save**, or
+- run `scripts/set-shortcut.sh` (default `^l` = Control-L; `^` Control, `~` Option,
+  `$` Shift, `@` Command, e.g. `scripts/set-shortcut.sh '@~f'`).
+
+Then quit and reopen Lightroom. Pick a combination Lightroom doesn't already use.
+To change or remove it, use **System Settings → Keyboard → Keyboard Shortcuts →
+App Shortcuts → Adobe Lightroom Classic**. On Windows, use a tool such as the
+Keyboard Tamer plug-in or AutoHotkey.
 
 ## What it changes
 

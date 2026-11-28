@@ -12,6 +12,7 @@ local menuItems = {
   { title = "Apply Leica Film Style to Selected Photos", file = "ApplyFilmStyle.lua" },
   { title = "Tag Leica Film Style Only (no develop change)", file = "TagFilmStyle.lua" },
   { title = "Write Debug Report for Selected Photo", file = "DebugReport.lua" },
+  { title = "Set Up Keyboard Shortcut…", file = "SetUpShortcut.lua" },
 }
 
 return {

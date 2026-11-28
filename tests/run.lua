@@ -134,6 +134,30 @@ test("serialises tables in a stable order", function()
   eq(Core.serialize({ b = { 3, 1 }, a = "x" }), '{\n  a = "x",\n  b = {\n    [1] = 3,\n    [2] = 1\n  }\n}')
 end)
 
+test("builds macOS shortcut specs", function()
+  local Shortcut = require "Shortcut"
+  eq(Shortcut.buildSpec { key = "L", ctrl = true }, "^l", "ctrl-L")
+  eq(Shortcut.buildSpec { key = "f", cmd = true, opt = true }, "~@f", "cmd-opt-F")
+  eq((Shortcut.buildSpec { key = "l" }), nil, "needs a modifier")
+  eq((Shortcut.buildSpec { key = "ll", ctrl = true }), nil, "one key only")
+  eq((Shortcut.buildSpec { key = "'", ctrl = true }), nil, "no quotes")
+  eq(Shortcut.describe("^~l"), "\226\140\131\226\140\165L", "symbols")
+  eq(Shortcut.command("^l"),
+    "defaults write com.adobe.LightroomClassicCC7 NSUserKeyEquivalents -dict-add "
+      .. "'   Apply Leica Film Style to Selected Photos' '^l'", "command")
+  assert(not pcall(Shortcut.command, "^l'; rm -rf /"), "rejects unsafe spec")
+end)
+
+test("shortcut title matches the menu item in Info.lua", function()
+  local Shortcut = require "Shortcut"
+  local info = dofile(root .. "/LeicaFilmStyles.lrplugin/Info.lua")
+  local found = false
+  for _, item in ipairs(info.LrLibraryMenuItems) do
+    if item.title == Shortcut.APPLY_TITLE then found = true end
+  end
+  assert(found, "Info.lua has no menu item titled " .. Shortcut.APPLY_TITLE)
+end)
+
 -- Optional: Adobe's own profiles, when installed (macOS).
 local adobeDir = "/Library/Application Support/Adobe/CameraRaw/Settings/Adobe/Profiles/Adobe Raw/"
 test("parses installed Adobe profiles used by Config.lua", function()

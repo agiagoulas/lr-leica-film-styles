@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p dist
           zip -r "dist/lr-leica-film-styles-$TAG.zip" \
-            LeicaFilmStyles.lrplugin README.md CHANGELOG.md LICENSE \
+            LeicaFilmStyles.lrplugin scripts README.md CHANGELOG.md LICENSE \
             -x '*.DS_Store'
 
       - name: Release notes from CHANGELOG.md
